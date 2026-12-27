@@ -1,0 +1,820 @@
+/* =====================================================
+   NEXTSTEP AI — PREMIUM LIQUID DESIGN SYSTEM
+   Shared theme for all application pages
+===================================================== */
+
+:root {
+    --ns-bg: #f2f7ff;
+    --ns-surface: rgba(255, 255, 255, 0.72);
+    --ns-surface-strong: rgba(255, 255, 255, 0.90);
+
+    --ns-primary: #356cf6;
+    --ns-cyan: #39c6e8;
+    --ns-violet: #8870f5;
+
+    --ns-text: #17233d;
+    --ns-muted: #687791;
+
+    --ns-border: rgba(255, 255, 255, 0.85);
+    --ns-shadow: 0 12px 40px rgba(44, 85, 150, 0.10);
+
+    --ns-radius: 22px;
+}
+
+/* Main application background */
+.stApp {
+    background:
+        radial-gradient(circle at 12% 15%,
+            rgba(75, 160, 255, 0.15),
+            transparent 32%),
+        radial-gradient(circle at 88% 20%,
+            rgba(150, 115, 255, 0.13),
+            transparent 30%),
+        linear-gradient(135deg, #f7faff, #edf5ff 55%, #f8f7ff);
+
+    color: var(--ns-text);
+}
+
+/* Main content */
+[data-testid="stMainBlockContainer"] {
+    max-width: 1450px;
+    padding-top: 2rem;
+    padding-bottom: 3rem;
+}
+
+/* Premium glass cards */
+[data-testid="stVerticalBlockBorderWrapper"] {
+    background: var(--ns-surface);
+    border: 1px solid var(--ns-border);
+    border-radius: var(--ns-radius);
+    box-shadow: var(--ns-shadow);
+    backdrop-filter: blur(18px);
+    -webkit-backdrop-filter: blur(18px);
+}
+
+/* Headings */
+h1,
+h2,
+h3 {
+    color: var(--ns-text);
+    letter-spacing: -0.5px;
+}
+
+/* Buttons */
+.stButton>button {
+    border: 1px solid rgba(255, 255, 255, 0.7);
+    border-radius: 14px;
+    background: linear-gradient(110deg,
+            var(--ns-primary),
+            #547df8,
+            var(--ns-violet));
+    color: white;
+    font-weight: 600;
+    padding: 0.65rem 1.3rem;
+    box-shadow: 0 7px 20px rgba(65, 105, 225, 0.20);
+    transition: all 0.25s ease;
+}
+
+.stButton>button:hover {
+    transform: translateY(-2px);
+    box-shadow: 0 12px 26px rgba(65, 105, 225, 0.28);
+    border-color: rgba(255, 255, 255, 0.95);
+}
+
+/* Input fields */
+.stTextInput input,
+.stTextArea textarea,
+.stSelectbox div[data-baseweb="select"] {
+    border-radius: 12px;
+}
+
+/* Smooth interaction */
+[data-testid="stMetric"] {
+    background: var(--ns-surface);
+    border: 1px solid var(--ns-border);
+    border-radius: 18px;
+    padding: 16px;
+    box-shadow: var(--ns-shadow);
+}
+
+/* Respect accessibility preferences */
+@media (prefers-reduced-motion: reduce) {
+
+    *,
+    *::before,
+    *::after {
+        animation-duration: 0.01ms !important;
+        transition-duration: 0.01ms !important;
+    }
+}
+
+/* =====================================================
+   PREMIUM LIQUID AMBIENT MOTION
+===================================================== */
+
+.stApp {
+    background-size: 200% 200%;
+    animation: liquidAmbient 18s ease-in-out infinite;
+}
+
+@keyframes liquidAmbient {
+    0% {
+        background-position: 0% 50%;
+    }
+
+    50% {
+        background-position: 100% 50%;
+    }
+
+    100% {
+        background-position: 0% 50%;
+    }
+}
+
+/* Subtle glass interaction */
+[data-testid="stVerticalBlockBorderWrapper"] {
+    transition:
+        transform 0.3s ease,
+        box-shadow 0.3s ease,
+        border-color 0.3s ease;
+}
+
+[data-testid="stVerticalBlockBorderWrapper"]:hover {
+    transform: translateY(-3px);
+    box-shadow: 0 18px 45px rgba(44, 85, 150, 0.15);
+    border-color: rgba(110, 160, 255, 0.35);
+}
+
+@media (prefers-reduced-motion: reduce) {
+    .stApp {
+        animation: none;
+    }
+}
+
+/* FIX: Allow animated background to remain visible */
+
+[data-testid="stAppViewContainer"],
+[data-testid="stMain"] {
+    background: transparent !important;
+}
+
+.stApp {
+    background-size: 200% 200% !important;
+    animation: liquidAmbient 18s ease-in-out infinite !important;
+}
+
+/* PREMIUM GLASS CARD HOVER */
+
+div[data-testid="stVerticalBlockBorderWrapper"] {
+    transition: transform 0.3s ease, box-shadow 0.3s ease !important;
+}
+
+div[data-testid="stVerticalBlockBorderWrapper"]:hover {
+    transform: translateY(-4px);
+    box-shadow: 0 18px 40px rgba(53, 108, 246, 0.16);
+}
+
+/* =====================================================
+   NEXTSTEP AI — PREMIUM SIDEBAR
+===================================================== */
+
+[data-testid="stSidebar"] {
+    background: linear-gradient(160deg,
+            #101c36 0%,
+            #172d52 55%,
+            #243e70 100%) !important;
+
+    border-right: 1px solid rgba(255, 255, 255, 0.12);
+}
+
+[data-testid="stSidebar"] [data-testid="stMarkdownContainer"] p {
+    color: #eaf2ff;
+}
+
+[data-testid="stSidebar"] label {
+    color: #eaf2ff !important;
+}
+
+[data-testid="stSidebar"] [role="radiogroup"] label {
+    border-radius: 12px;
+    padding: 8px 12px;
+    transition: background 0.25s ease;
+}
+
+[data-testid="stSidebar"] [role="radiogroup"] label:hover {
+    background: rgba(255, 255, 255, 0.10);
+}
+
+/* =====================================================
+   PREMIUM TYPOGRAPHY SYSTEM
+===================================================== */
+
+.stApp h1 {
+    font-size: clamp(2rem, 3vw, 2.8rem);
+    font-weight: 750;
+    letter-spacing: -1.4px;
+    color: #172b4d;
+}
+
+.stApp h2 {
+    font-size: clamp(1.45rem, 2vw, 1.9rem);
+    font-weight: 700;
+    letter-spacing: -0.7px;
+    color: #20385f;
+}
+
+.stApp h3 {
+    font-size: 1.2rem;
+    font-weight: 650;
+    color: #29456d;
+}
+
+.stApp p,
+.stApp li {
+    line-height: 1.65;
+}
+
+.stApp small {
+    color: #687791;
+}
+
+/* --------------------------------------------------
+   PREMIUM TOP NAVIGATION
+-------------------------------------------------- */
+
+/* Completely hide old sidebar */
+[data-testid="stSidebar"],
+[data-testid="stSidebarCollapsedControl"] {
+    display: none !important;
+}
+
+/* Remove sidebar space */
+[data-testid="stAppViewContainer"] {
+    margin-left: 0 !important;
+}
+
+/* Top navigation glass surface */
+[data-testid="stMainBlockContainer"]>div>div[data-testid="stHorizontalBlock"]:first-child {
+    background: rgba(255, 255, 255, 0.68);
+    backdrop-filter: blur(22px);
+    -webkit-backdrop-filter: blur(22px);
+    border: 1px solid rgba(255, 255, 255, 0.9);
+    border-radius: 20px;
+    padding: 14px 16px;
+    box-shadow: 0 8px 30px rgba(44, 85, 150, 0.09);
+    align-items: center;
+}
+
+/* Navigation button transitions */
+.stButton>button {
+    transition: all 0.25s ease !important;
+}
+
+/* Navigation hover effect */
+.stButton>button:hover {
+    transform: translateY(-2px);
+    box-shadow: 0 8px 20px rgba(53, 108, 246, 0.18);
+}
+
+/* Navigation divider */
+[data-testid="stMainBlockContainer"] hr {
+    border-color: rgba(120, 150, 200, 0.18);
+}
+
+/* --------------------------------------------------
+   ADVANCED LIQUID GLASS NAVIGATION
+-------------------------------------------------- */
+
+/* Navigation glass container */
+[data-testid="stMainBlockContainer"]>div>div[data-testid="stHorizontalBlock"]:first-child {
+    background: linear-gradient(135deg,
+            rgba(255, 255, 255, 0.88),
+            rgba(231, 243, 255, 0.72)) !important;
+
+    border: 1px solid rgba(255, 255, 255, 0.95) !important;
+    border-radius: 22px !important;
+
+    box-shadow:
+        0 10px 35px rgba(53, 108, 246, 0.08),
+        inset 0 1px 0 rgba(255, 255, 255, 0.95);
+
+    backdrop-filter: blur(24px);
+    -webkit-backdrop-filter: blur(24px);
+}
+
+/* Navigation buttons */
+[data-testid="stMainBlockContainer"]>div>div[data-testid="stHorizontalBlock"]:first-child .stButton>button {
+    min-height: 42px;
+    border-radius: 13px !important;
+    font-size: 0.88rem !important;
+    font-weight: 650 !important;
+    white-space: nowrap;
+}
+
+/* Active navigation button */
+[data-testid="stMainBlockContainer"]>div>div[data-testid="stHorizontalBlock"]:first-child button[data-testid="stBaseButton-primary"] {
+    background: linear-gradient(110deg,
+            #356cf6,
+            #438eea,
+            #39bde2) !important;
+
+    color: white !important;
+    border: 1px solid rgba(255, 255, 255, 0.65) !important;
+
+    box-shadow:
+        0 5px 16px rgba(53, 108, 246, 0.28),
+        inset 0 1px 0 rgba(255, 255, 255, 0.30);
+}
+
+/* Inactive navigation buttons */
+[data-testid="stMainBlockContainer"]>div>div[data-testid="stHorizontalBlock"]:first-child button[data-testid="stBaseButton-secondary"] {
+    background: rgba(255, 255, 255, 0.48) !important;
+    color: #405675 !important;
+    border: 1px solid transparent !important;
+}
+
+/* Smooth hover interaction */
+[data-testid="stMainBlockContainer"]>div>div[data-testid="stHorizontalBlock"]:first-child .stButton>button:hover {
+    transform: translateY(-3px);
+    box-shadow: 0 9px 22px rgba(53, 108, 246, 0.18);
+    border-color: rgba(83, 145, 255, 0.35) !important;
+}
+
+/* Keyboard focus */
+[data-testid="stMainBlockContainer"]>div>div[data-testid="stHorizontalBlock"]:first-child .stButton>button:focus-visible {
+    outline: 2px solid #39bde2 !important;
+    outline-offset: 3px;
+}
+/* =========================================
+   PREMIUM AI SEARCH EXPERIENCE
+========================================= */
+
+.premium-search-heading {
+    margin: 12px 0 18px 0;
+}
+
+.premium-search-heading span {
+    color: #3988ed;
+    font-size: 11px;
+    font-weight: 800;
+    letter-spacing: 2px;
+}
+
+.premium-search-heading h3 {
+    color: #172b4d;
+    font-size: 25px;
+    font-weight: 750;
+    margin: 8px 0 5px 0;
+}
+
+.premium-search-heading p {
+    color: #687791;
+    font-size: 14px;
+    margin-bottom: 14px;
+}
+
+/* Glass Search Input */
+
+div[data-testid="stTextInput"] div[data-baseweb="input"] {
+    background: rgba(255, 255, 255, 0.78) !important;
+    border: 1px solid rgba(95, 145, 230, 0.22) !important;
+    border-radius: 16px !important;
+    min-height: 54px;
+    box-shadow: 0 8px 25px rgba(53, 108, 246, 0.07);
+    transition: all 0.3s ease;
+}
+
+div[data-testid="stTextInput"] div[data-baseweb="input"]:focus-within {
+    border: 1px solid #5b9cff !important;
+    box-shadow:
+        0 0 0 3px rgba(53, 108, 246, 0.10),
+        0 10px 30px rgba(53, 108, 246, 0.14) !important;
+    transform: translateY(-2px);
+}
+
+div[data-testid="stTextInput"] input {
+    color: #172b4d !important;
+    font-size: 15px !important;
+    padding: 12px 16px !important;
+}
+
+div[data-testid="stTextInput"] input::placeholder {
+    color: #91a0b8 !important;
+}
+/* =========================================
+   PREMIUM SEARCH MODE SELECTOR
+========================================= */
+
+div[data-testid="stRadio"] > label {
+    color: #172b4d !important;
+    font-weight: 700;
+    font-size: 14px;
+}
+
+div[data-testid="stRadio"] div[role="radiogroup"] {
+    display: flex;
+    gap: 10px;
+    padding: 7px;
+    background: rgba(255, 255, 255, 0.58);
+    border: 1px solid rgba(95, 145, 230, 0.18);
+    border-radius: 16px;
+    width: fit-content;
+}
+
+div[data-testid="stRadio"] div[role="radiogroup"] label {
+    background: rgba(255, 255, 255, 0.55);
+    border: 1px solid transparent;
+    border-radius: 12px;
+    padding: 9px 16px;
+    transition: all 0.25s ease;
+}
+
+div[data-testid="stRadio"] div[role="radiogroup"] label:hover {
+    background: rgba(53, 108, 246, 0.08);
+    transform: translateY(-2px);
+}
+
+div[data-testid="stRadio"] div[role="radiogroup"] label:has(input:checked) {
+    background: linear-gradient(120deg, #356cf6, #39c6e8);
+    color: white !important;
+    box-shadow: 0 5px 16px rgba(53, 108, 246, 0.20);
+}
+
+div[data-testid="stRadio"] div[role="radiogroup"] label:has(input:checked) * {
+    color: white !important;
+}
+/* =========================================
+   PREMIUM OPPORTUNITY FILTER PANEL
+========================================= */
+
+div[class*="st-key-explore_filter_panel"] {
+    background: rgba(255, 255, 255, 0.62) !important;
+    border: 1px solid rgba(255, 255, 255, 0.9) !important;
+    border-radius: 22px !important;
+    padding: 22px 24px !important;
+    box-shadow: 0 12px 35px rgba(53, 108, 246, 0.08);
+    backdrop-filter: blur(20px);
+}
+
+/* Filter heading */
+
+div[class*="st-key-explore_filter_panel"] h3 {
+    color: #172b4d !important;
+    font-size: 19px !important;
+    font-weight: 750 !important;
+    margin-bottom: 18px;
+}
+
+/* Dropdown styling */
+
+div[data-testid="stSelectbox"] div[data-baseweb="select"] > div {
+    background: rgba(255, 255, 255, 0.85) !important;
+    border: 1px solid rgba(95, 145, 230, 0.22) !important;
+    border-radius: 13px !important;
+    min-height: 46px;
+    transition: all 0.25s ease;
+}
+
+div[data-testid="stSelectbox"] div[data-baseweb="select"] > div:hover {
+    border-color: #6b9eff !important;
+    box-shadow: 0 5px 16px rgba(53, 108, 246, 0.09);
+}
+
+div[data-testid="stSelectbox"] label {
+    color: #344b70 !important;
+    font-weight: 650 !important;
+    font-size: 13px !important;
+}
+/* =========================================
+   PREMIUM OPPORTUNITY RESULT CARDS
+========================================= */
+
+div[class*="st-key-opportunity_card_"] {
+    background: linear-gradient(
+        145deg,
+        rgba(255,255,255,0.88),
+        rgba(235,245,255,0.70)
+    ) !important;
+
+    border: 1px solid rgba(255,255,255,0.95) !important;
+    border-radius: 22px !important;
+    padding: 24px !important;
+
+    box-shadow:
+        0 10px 35px rgba(53,108,246,0.08),
+        inset 0 1px 0 rgba(255,255,255,0.9);
+
+    backdrop-filter: blur(20px);
+
+    transition: transform 0.3s ease, box-shadow 0.3s ease;
+}
+
+/* Card hover */
+
+div[class*="st-key-opportunity_card_"]:hover {
+    transform: translateY(-4px);
+
+    box-shadow:
+        0 18px 42px rgba(53,108,246,0.15),
+        inset 0 1px 0 rgba(255,255,255,0.95);
+}
+
+/* Opportunity title */
+
+div[class*="st-key-opportunity_card_"] h3 {
+    color: #172b4d !important;
+    font-size: 21px !important;
+    font-weight: 750 !important;
+    letter-spacing: -0.4px;
+}
+
+/* Provider information */
+
+div[class*="st-key-opportunity_card_"] [data-testid="stCaptionContainer"] {
+    color: #71819a !important;
+    font-size: 13px;
+}
+
+/* Information labels */
+
+div[class*="st-key-opportunity_card_"] [data-testid="stMarkdownContainer"] strong {
+    color: #3981dc;
+    font-weight: 700;
+}
+
+/* Expandable details */
+
+div[class*="st-key-opportunity_card_"] [data-testid="stExpander"] {
+    background: rgba(255,255,255,0.65);
+    border: 1px solid rgba(95,145,230,0.18);
+    border-radius: 14px;
+}
+
+/* Progress bar */
+
+div[class*="st-key-opportunity_card_"] [data-testid="stProgressBar"] {
+    border-radius: 20px;
+    overflow: hidden;
+}
+/* =========================================
+   STUDENT PROFILE HERO
+========================================= */
+
+.profile-hero {
+    position: relative;
+    overflow: hidden;
+    padding: 32px 36px;
+    margin: 12px 0 28px 0;
+    border-radius: 24px;
+
+    background:
+        radial-gradient(circle at 90% 10%,
+            rgba(57,198,232,0.25), transparent 35%),
+        linear-gradient(120deg,
+            rgba(255,255,255,0.92),
+            rgba(224,239,255,0.78));
+
+    border: 1px solid rgba(255,255,255,0.95);
+    box-shadow: 0 12px 35px rgba(53,108,246,0.09);
+    backdrop-filter: blur(20px);
+}
+
+.profile-hero-tag {
+    color: #3988ed;
+    font-size: 11px;
+    font-weight: 800;
+    letter-spacing: 2px;
+}
+
+.profile-hero h1 {
+    color: #172b4d !important;
+    font-size: clamp(25px, 3vw, 34px) !important;
+    font-weight: 800 !important;
+    margin: 12px 0 8px 0;
+}
+
+.profile-hero p {
+    color: #687791;
+    font-size: 14px;
+    max-width: 720px;
+    line-height: 1.7;
+}
+
+.profile-hero-footer {
+    margin-top: 22px;
+    color: #3988ed;
+    font-size: 10px;
+    font-weight: 800;
+    letter-spacing: 1.8px;
+}
+/* =========================================
+   PREMIUM STUDENT PROFILE TABS
+========================================= */
+
+div[data-testid="stTabs"] [data-baseweb="tab-list"] {
+    background: rgba(255,255,255,0.58);
+    border: 1px solid rgba(255,255,255,0.9);
+    border-radius: 16px;
+    padding: 7px;
+    gap: 8px;
+}
+
+div[data-testid="stTabs"] button[data-baseweb="tab"] {
+    border-radius: 12px;
+    color: #687791;
+    font-weight: 700;
+    padding: 10px 22px;
+    transition: all 0.25s ease;
+}
+
+div[data-testid="stTabs"] button[data-baseweb="tab"]:hover {
+    background: rgba(53,108,246,0.08);
+    color: #356cf6;
+}
+
+div[data-testid="stTabs"] button[aria-selected="true"] {
+    background: linear-gradient(120deg,#356cf6,#39c6e8);
+    color: white !important;
+    box-shadow: 0 5px 16px rgba(53,108,246,0.20);
+}
+
+div[data-testid="stTabs"] button[aria-selected="true"] p {
+    color: white !important;
+}
+/* =========================================
+   STUDENT PROFILE FORM SECTIONS
+========================================= */
+
+.profile-form-section {
+    margin: 24px 0 18px 0;
+    padding: 18px 22px;
+    border-radius: 17px;
+
+    background: linear-gradient(
+        120deg,
+        rgba(255,255,255,0.82),
+        rgba(232,243,255,0.68)
+    );
+
+    border: 1px solid rgba(255,255,255,0.95);
+    box-shadow: 0 7px 22px rgba(53,108,246,0.06);
+    backdrop-filter: blur(16px);
+}
+
+.profile-form-section span {
+    color: #3988ed;
+    font-size: 10px;
+    font-weight: 800;
+    letter-spacing: 1.8px;
+}
+
+.profile-form-section h3 {
+    color: #172b4d !important;
+    font-size: 18px !important;
+    font-weight: 750 !important;
+    margin: 7px 0 4px 0;
+}
+
+.profile-form-section p {
+    color: #687791;
+    font-size: 13px;
+    margin: 0;
+}
+/* =====================================================
+   NEXTSTEP AI — INTERVIEW PREPARATION PREMIUM UI
+===================================================== */
+
+/* Interview page heading */
+[data-testid="stMain"] h1 {
+    color: #172b4d !important;
+    font-weight: 800 !important;
+    letter-spacing: -1px;
+}
+
+/* Interview configuration cards */
+div[data-testid="stForm"],
+div[data-testid="stVerticalBlockBorderWrapper"] {
+    border-radius: 20px;
+}
+
+/* Interview configuration labels */
+div[data-testid="stSelectbox"] label,
+div[data-testid="stRadio"] label,
+div[data-testid="stNumberInput"] label,
+div[data-testid="stTextArea"] label {
+    color: #344b70 !important;
+    font-weight: 650 !important;
+}
+
+/* Interview answer area */
+div[data-testid="stTextArea"] textarea {
+    background: rgba(255,255,255,0.88) !important;
+    border: 1px solid rgba(95,145,230,0.24) !important;
+    border-radius: 16px !important;
+    color: #172b4d !important;
+    font-size: 15px !important;
+    line-height: 1.7 !important;
+    padding: 15px !important;
+    min-height: 180px;
+    transition: all 0.25s ease;
+}
+
+div[data-testid="stTextArea"] textarea:focus {
+    border-color: #5b9cff !important;
+    box-shadow: 0 0 0 3px rgba(53,108,246,0.10) !important;
+}
+
+/* Interview metrics */
+div[data-testid="stMetric"] {
+    background: linear-gradient(
+        145deg,
+        rgba(255,255,255,0.92),
+        rgba(232,243,255,0.78)
+    ) !important;
+    border: 1px solid rgba(255,255,255,0.95) !important;
+    border-radius: 18px !important;
+    padding: 18px !important;
+    box-shadow: 0 8px 25px rgba(53,108,246,0.07);
+}
+
+div[data-testid="stMetricLabel"] {
+    color: #687791 !important;
+    font-weight: 650 !important;
+}
+
+div[data-testid="stMetricValue"] {
+    color: #172b4d !important;
+    font-weight: 800 !important;
+}
+
+/* Interview progress bar */
+div[data-testid="stProgress"] {
+    background: rgba(53,108,246,0.08);
+    border-radius: 20px;
+    overflow: hidden;
+}
+
+div[data-testid="stProgress"] > div > div > div {
+    background: linear-gradient(
+        90deg,
+        #356cf6,
+        #39c6e8,
+        #8870f5
+    ) !important;
+    border-radius: 20px;
+}
+
+/* Interview action buttons */
+div[data-testid="stMain"] .stButton > button {
+    min-height: 44px;
+    border-radius: 13px !important;
+    font-weight: 700 !important;
+}
+
+/* Interview question information */
+div[data-testid="stMain"] [data-testid="stCaptionContainer"] {
+    color: #687791 !important;
+}
+
+/* Success and information messages */
+div[data-testid="stAlert"] {
+    border-radius: 14px !important;
+    border: 1px solid rgba(95,145,230,0.18);
+}
+
+/* Interview question separator */
+div[data-testid="stMain"] hr {
+    border-color: rgba(120,150,200,0.20) !important;
+}
+
+/* Smooth interaction */
+div[data-testid="stMain"] button,
+div[data-testid="stMain"] textarea {
+    transition: all 0.25s ease;
+}
+
+/* Accessibility */
+@media (prefers-reduced-motion: reduce) {
+    *,
+    *::before,
+    *::after {
+        animation: none !important;
+        transition: none !important;
+        transform: none !important;
+    }
+}
+
+/* Mobile interview layout */
+@media (max-width: 768px) {
+    div[data-testid="stMainBlockContainer"] {
+        padding: 1rem !important;
+    }
+
+    div[data-testid="stMetric"] {
+        padding: 12px !important;
+    }
+
+    div[data-testid="stTextArea"] textarea {
+        min-height: 150px;
+    }
+}

@@ -1,0 +1,30 @@
+﻿__pycache__/
+*.py[cod]
+*.log
+
+.venv/
+venv/
+env/
+
+.ipynb_checkpoints/
+*.ipynb
+
+.streamlit/secrets.toml
+
+.DS_Store
+Thumbs.db
+
+
+# Project backups and local databases
+backups/
+database/*.db
+database/*.db-journal
+database/*.db-wal
+database/*.db-shm
+
+# Local model files and caches
+models/*
+
+# Local logs and student data
+app/streamlit_log.txt
+data/students.csv

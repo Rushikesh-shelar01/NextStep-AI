@@ -1,0 +1,11 @@
+opportunity_id,title,organization,opportunity_type,domain,required_skills,city,mode,registration_fee_inr,duration_weeks,experience_level,official_url,listing_status
+1,Python Developer Intern,Tech Solutions,Internship,Python,Python,Nashik,Hybrid,0,12,Beginner,https://example.com/opportunity1,Sample Data
+2,Machine Learning Intern,AI Innovations,Internship,Machine Learning,"Python, Machine Learning",Pune,Onsite,0,16,Intermediate,https://example.com/opportunity2,Sample Data
+3,Data Science Workshop,Skill Academy,Workshop,Data Science,"Python, Statistics",Mumbai,Onsite,299,1,Beginner,https://example.com/opportunity3,Sample Data
+4,Web Development Hackathon,Code Warriors,Hackathon,Web Development,"HTML, CSS, JavaScript",Pune,Hybrid,0,2,Intermediate,https://example.com/opportunity4,Sample Data
+5,AI/ML Training Program,Learn Tech,Training,AI/ML,"Python, AI",Remote,Online,499,8,Beginner,https://example.com/opportunity5,Sample Data
+6,Data Analyst Intern,Data Insights,Internship,Data Analytics,"Python, SQL, Excel",Nashik,Onsite,0,12,Beginner,https://example.com/opportunity6,Sample Data
+7,Python Programming Competition,Code Masters,Competition,Python,Python,Mumbai,Online,100,1,Beginner,https://example.com/opportunity7,Sample Data
+8,Cloud Computing Workshop,Cloud Academy,Workshop,Cloud Computing,Cloud Computing,Remote,Online,199,2,Beginner,https://example.com/opportunity8,Sample Data
+9,Full Stack Developer Intern,Web Solutions,Internship,Web Development,"HTML, CSS, JavaScript, Python",Pune,Hybrid,0,16,Intermediate,https://example.com/opportunity9,Sample Data
+10,Artificial Intelligence Hackathon,Innovate AI,Hackathon,Artificial Intelligence,"Python, Machine Learning",Remote,Online,0,2,Intermediate,https://example.com/opportunity10,Sample Data

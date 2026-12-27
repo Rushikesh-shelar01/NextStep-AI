@@ -1,0 +1,6 @@
+﻿streamlit==1.51.0
+pandas==2.3.3
+numpy==2.3.5
+sentence-transformers==6.3.0
+torch==2.15.0
+scikit-learn==1.7.2
